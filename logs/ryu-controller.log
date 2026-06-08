@@ -1,0 +1,30 @@
+    __import__(name)
+  File "/controller/sdn_controller.py", line 159
+    drop_reason = f"Source IP {ipv4_pkt.src} blocked by firewall"
+                                                                ^
+SyntaxError: invalid syntax
+  File "/usr/local/lib/python3.11/site-packages/ryu/app/wsgi.py", line 109, in <module>
+    class _AlreadyHandledResponse(Response):
+  File "/usr/local/lib/python3.11/site-packages/ryu/app/wsgi.py", line 111, in _AlreadyHandledResponse
+    from eventlet.wsgi import ALREADY_HANDLED
+ImportError: cannot import name 'ALREADY_HANDLED' from 'eventlet.wsgi' (/usr/local/lib/python3.11/site-packages/eventlet/wsgi.py)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/eventlet/timeout.py", line 166, in wrap_is_timeout
+    base.is_timeout = property(lambda _: True)
+    ^^^^^^^^^^^^^^^
+TypeError: cannot set 'is_timeout' attribute of immutable type 'TimeoutError'
+  File "/usr/local/lib/python3.8/site-packages/ryu/app/wsgi.py", line 109, in <module>
+    class _AlreadyHandledResponse(Response):
+  File "/usr/local/lib/python3.8/site-packages/ryu/app/wsgi.py", line 111, in _AlreadyHandledResponse
+    from eventlet.wsgi import ALREADY_HANDLED
+ImportError: cannot import name 'ALREADY_HANDLED' from 'eventlet.wsgi' (/usr/local/lib/python3.8/site-packages/eventlet/wsgi.py)
+  File "/usr/local/lib/python3.8/site-packages/dns/zone.py", line 120, in <module>
+    class Zone(dns.transaction.TransactionManager):
+  File "/usr/local/lib/python3.8/site-packages/dns/zone.py", line 774, in Zone
+    ) -> dns.rdtypes.ANY.SOA.SOA:
+AttributeError: module 'dns.rdtypes' has no attribute 'ANY'
+  File "/usr/local/lib/python3.8/site-packages/dns/zone.py", line 86, in <module>
+    class Zone(dns.transaction.TransactionManager):
+  File "/usr/local/lib/python3.8/site-packages/dns/zone.py", line 757, in Zone
+    ) -> dns.rdtypes.ANY.SOA.SOA:
+AttributeError: module 'dns.rdtypes' has no attribute 'ANY'

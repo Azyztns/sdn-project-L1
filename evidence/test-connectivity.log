@@ -1,0 +1,9 @@
+============================================
+ Connectivity Test - Mon Jun  8 02:16:05 PM CET 2026
+============================================
+
+--- Test 1a: Basic L2 forwarding ---
+
+[0;34m[INFO][0m Testing: host1 (10.0.0.2) from host1
+Cannot open network namespace "host1": No such file or directory
+[0;31m[FAIL][0m Ping host1 -> 10.0.0.2 FAILED (but expected success!)

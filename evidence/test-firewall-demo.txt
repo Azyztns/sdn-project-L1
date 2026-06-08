@@ -1,0 +1,20 @@
+=== L1 Demo Firewall ===
+Mon Jun  8 03:28:30 PM CET 2026
+{
+  "block_icmp": true
+}--- blocked ---
+PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+
+--- 10.0.0.2 ping statistics ---
+2 packets transmitted, 0 received, 100% packet loss, time 1038ms
+
+{
+  "block_icmp": false
+}--- restored ---
+PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.205 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=0.107 ms
+
+--- 10.0.0.2 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1018ms
+rtt min/avg/max/mdev = 0.107/0.156/0.205/0.049 ms

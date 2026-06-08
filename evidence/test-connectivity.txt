@@ -1,0 +1,26 @@
+=== L1 Connectivity Test ===
+Mon Jun  8 02:25:32 PM CET 2026
+--- host1 -> host2 ---
+PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+
+--- 10.0.0.2 ping statistics ---
+3 packets transmitted, 0 received, 100% packet loss, time 2063ms
+
+--- host1 -> host3 ---
+PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=5.84 ms
+64 bytes from 10.0.0.3: icmp_seq=2 ttl=64 time=0.051 ms
+64 bytes from 10.0.0.3: icmp_seq=3 ttl=64 time=0.154 ms
+
+--- 10.0.0.3 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2060ms
+rtt min/avg/max/mdev = 0.051/2.014/5.839/2.704 ms
+--- host2 -> host3 ---
+PING 10.0.0.3 (10.0.0.3) 56(84) bytes of data.
+64 bytes from 10.0.0.3: icmp_seq=1 ttl=64 time=10.8 ms
+64 bytes from 10.0.0.3: icmp_seq=2 ttl=64 time=0.416 ms
+64 bytes from 10.0.0.3: icmp_seq=3 ttl=64 time=0.149 ms
+
+--- 10.0.0.3 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2007ms
+rtt min/avg/max/mdev = 0.149/3.794/10.817/4.967 ms

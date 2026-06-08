@@ -1,0 +1,18 @@
+1e530711-b8a8-4e70-bdfe-752d19eb15c0
+    Bridge br-int
+        Controller "tcp:127.0.0.1:6653"
+            is_connected: true
+        Port vxlan0
+            Interface vxlan0
+                type: vxlan
+                options: {dst_port="4789", key="100", remote_ip="127.0.0.1"}
+        Port host1-ovs
+            Interface host1-ovs
+        Port host2-ovs
+            Interface host2-ovs
+        Port br-int
+            Interface br-int
+                type: internal
+        Port host3-ovs
+            Interface host3-ovs
+    ovs_version: "3.7.1"

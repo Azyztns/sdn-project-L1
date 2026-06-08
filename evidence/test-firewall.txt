@@ -1,0 +1,21 @@
+=== L1 Firewall Test ===
+{
+  "block_icmp": true
+}
+--- ICMP blocked test ---
+PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+
+--- 10.0.0.2 ping statistics ---
+2 packets transmitted, 0 received, 100% packet loss, time 1055ms
+
+--- Restoring connectivity ---
+{
+  "block_icmp": false
+}--- Post-restore ping ---
+PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=4.22 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=0.659 ms
+
+--- 10.0.0.2 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1001ms
+rtt min/avg/max/mdev = 0.659/2.438/4.218/1.779 ms

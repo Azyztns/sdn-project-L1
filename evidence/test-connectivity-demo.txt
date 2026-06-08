@@ -1,0 +1,11 @@
+=== L1 Demo Connectivity ===
+Mon Jun  8 03:28:28 PM CET 2026
+--- host1->host2 ---
+PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.
+64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.046 ms
+64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=0.059 ms
+64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=0.044 ms
+
+--- 10.0.0.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2032ms
+rtt min/avg/max/mdev = 0.044/0.049/0.059/0.006 ms

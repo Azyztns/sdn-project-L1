@@ -1,0 +1,84 @@
+services:
+  # =========================================
+  # Ryu SDN Controller
+  # =========================================
+  controller:
+    image: unibaktr/ryu:latest
+    container_name: ryu-controller
+    privileged: true
+    network_mode: "host"
+    volumes:
+      - ./controller:/controller
+      - ./logs:/logs
+    entrypoint: ["ryu-manager"]
+    command: >
+      --ofp-tcp-listen-port 6653
+      --wsapi-port 8080
+      --verbose
+      /controller/sdn_controller.py
+
+  # =========================================
+  # Test Containers
+  # =========================================
+  host1:
+    image: alpine:latest
+    container_name: host1
+    privileged: true
+    network_mode: "none"
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    volumes:
+      - ./scripts:/scripts
+    command: >
+      sh -c "
+        apk add --no-cache iproute2 iperf3 net-tools curl tcpdump &&
+        tail -f /dev/null
+      "
+    healthcheck:
+      test: ["CMD", "ip", "link", "show", "eth0"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  host2:
+    image: alpine:latest
+    container_name: host2
+    privileged: true
+    network_mode: "none"
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    volumes:
+      - ./scripts:/scripts
+    command: >
+      sh -c "
+        apk add --no-cache iproute2 iperf3 net-tools curl tcpdump &&
+        tail -f /dev/null
+      "
+    healthcheck:
+      test: ["CMD", "ip", "link", "show", "eth0"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  host3:
+    image: alpine:latest
+    container_name: host3
+    privileged: true
+    network_mode: "none"
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    volumes:
+      - ./scripts:/scripts
+    command: >
+      sh -c "
+        apk add --no-cache iproute2 iperf3 net-tools curl tcpdump &&
+        tail -f /dev/null
+      "
+    healthcheck:
+      test: ["CMD", "ip", "link", "show", "eth0"]
+      interval: 10s
+      timeout: 5s
+      retries: 5

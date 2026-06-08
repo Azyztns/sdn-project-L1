@@ -1,0 +1,155 @@
+sudo: docker-compose: command not found
+unknown shorthand flag: 'd' in -d
+
+Usage:  docker [OPTIONS] COMMAND [ARG...]
+
+Run 'docker --help' for more information
+time="2026-06-08T14:04:52+01:00" level=warning msg="/home/xherogasm/projects/L1/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ host2 Pulling 
+ host1 Pulling 
+ host3 Pulling 
+ 6a0ac1617861 Pulling fs layer 
+ 6a0ac1617861 Pulling fs layer 
+ 6a0ac1617861 Pulling fs layer 
+ 6a0ac1617861 Downloading [=============>                                     ]  1.049MB/3.864MB
+ 6a0ac1617861 Downloading [=============>                                     ]  1.049MB/3.864MB
+ 6a0ac1617861 Downloading [=============>                                     ]  1.049MB/3.864MB
+ 6a0ac1617861 Downloading [===========================>                       ]  2.097MB/3.864MB
+ 6a0ac1617861 Downloading [===========================>                       ]  2.097MB/3.864MB
+ 6a0ac1617861 Downloading [===========================>                       ]  2.097MB/3.864MB
+ 6a0ac1617861 Downloading [========================================>          ]  3.146MB/3.864MB
+ 6a0ac1617861 Downloading [========================================>          ]  3.146MB/3.864MB
+ 6a0ac1617861 Downloading [========================================>          ]  3.146MB/3.864MB
+ 6a0ac1617861 Downloading [========================================>          ]  3.146MB/3.864MB
+ 6a0ac1617861 Downloading [========================================>          ]  3.146MB/3.864MB
+ 6a0ac1617861 Downloading [========================================>          ]  3.146MB/3.864MB
+ 6a0ac1617861 Downloading [==================================================>]  3.864MB/3.864MB
+ 6a0ac1617861 Downloading [==================================================>]  3.864MB/3.864MB
+ 6a0ac1617861 Downloading [==================================================>]  3.864MB/3.864MB
+ 6a0ac1617861 Download complete 
+ 6a0ac1617861 Pull complete 
+ 6a0ac1617861 Download complete 
+ 6a0ac1617861 Pull complete 
+ 6a0ac1617861 Download complete 
+ 6a0ac1617861 Pull complete 
+ 4e0cb4ac63e7 Download complete 
+ a63813f19ccb Download complete 
+ host1 Pulled 
+ 4e0cb4ac63e7 Download complete 
+ a63813f19ccb Download complete 
+ a63813f19ccb Download complete 
+ 4e0cb4ac63e7 Download complete 
+ host2 Pulled 
+ host3 Pulled 
+ Container ryu-controller  Creating
+ Container host3  Creating
+ Container host2  Creating
+ Container host1  Creating
+ Container ryu-controller  Created
+ Container host3  Created
+ Container host2  Created
+ Container host1  Created
+ Container host1  Starting
+ Container host2  Starting
+ Container host3  Starting
+ Container ryu-controller  Starting
+ Container host2  Started
+ Container host1  Started
+ Container host3  Started
+ Container ryu-controller  Started
+ Container host1  Creating
+ Container host3  Creating
+ Container ryu-controller  Creating
+ Container host2  Creating
+ Container ryu-controller  Created
+ Container host2  Created
+ Container host3  Created
+ Container host1  Created
+ Container host2  Starting
+ Container host3  Starting
+ Container ryu-controller  Starting
+ Container host1  Starting
+ Container host1  Started
+ Container host3  Started
+ Container host2  Started
+ Container ryu-controller  Started
+ Container host1  Creating
+ Container host2  Creating
+ Container host3  Creating
+ Container ryu-controller  Creating
+ Container ryu-controller  Created
+ Container host3  Created
+ Container host2  Created
+ Container host1  Created
+ Container ryu-controller  Starting
+ Container host2  Starting
+ Container host3  Starting
+ Container host1  Starting
+ Container host2  Started
+ Container host3  Started
+ Container host1  Started
+ Container ryu-controller  Started
+ Container host3  Creating
+ Container ryu-controller  Creating
+ Container host2  Creating
+ Container host1  Creating
+ Container ryu-controller  Created
+ Container host3  Created
+ Container host1  Created
+ Container host2  Created
+ Container host3  Starting
+ Container host1  Starting
+ Container host2  Starting
+ Container ryu-controller  Starting
+ Container host2  Started
+ Container ryu-controller  Started
+ Container host1  Started
+ Container host3  Started
+ Container host3  Creating
+ Container ryu-controller  Creating
+ Container host1  Creating
+ Container host2  Creating
+ Container ryu-controller  Created
+ Container host2  Created
+ Container host1  Created
+ Container host3  Created
+ Container ryu-controller  Starting
+ Container host2  Starting
+ Container host1  Starting
+ Container host3  Starting
+ Container host2  Started
+ Container host1  Started
+ Container ryu-controller  Started
+ Container host3  Started
+ Container ryu-controller  Creating
+ Container host2  Creating
+ Container host3  Creating
+ Container host1  Creating
+ Container ryu-controller  Created
+ Container host3  Created
+ Container host1  Created
+ Container host2  Created
+ Container host1  Starting
+ Container host3  Starting
+ Container ryu-controller  Starting
+ Container host2  Starting
+ Container ryu-controller  Started
+ Container host2  Started
+ Container host1  Started
+ Container host3  Started
+ Container host3  Creating
+ Container ryu-controller  Creating
+ Container host1  Creating
+ Container host2  Creating
+ Container ryu-controller  Created
+ Container host1  Created
+ Container host2  Created
+ Container host3  Created
+ Container ryu-controller  Starting
+ Container host3  Starting
+ Container host1  Starting
+ Container host2  Starting
+ Container host1  Started
+ Container ryu-controller  Started
+ Container host2  Started
+ Container host3  Started

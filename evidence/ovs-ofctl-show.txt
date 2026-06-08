@@ -1,0 +1,28 @@
+OFPT_FEATURES_REPLY (OF1.3) (xid=0x2): dpid:0000aa775d937a4a
+n_tables:254, n_buffers:0
+capabilities: FLOW_STATS TABLE_STATS PORT_STATS GROUP_STATS QUEUE_STATS
+OFPST_PORT_DESC reply (OF1.3) (xid=0x3):
+ 4(vxlan0): addr:1e:99:a6:0c:1e:ad
+     config:     0
+     state:      LIVE
+     speed: 0 Mbps now, 0 Mbps max
+ 5(host1-ovs): addr:7a:03:76:12:da:52
+     config:     0
+     state:      LIVE
+     current:    10GB-FD COPPER
+     speed: 10000 Mbps now, 0 Mbps max
+ 6(host2-ovs): addr:ce:62:7a:b6:dd:b5
+     config:     0
+     state:      LIVE
+     current:    10GB-FD COPPER
+     speed: 10000 Mbps now, 0 Mbps max
+ 7(host3-ovs): addr:1a:90:bc:8a:53:c5
+     config:     0
+     state:      LIVE
+     current:    10GB-FD COPPER
+     speed: 10000 Mbps now, 0 Mbps max
+ LOCAL(br-int): addr:aa:77:5d:93:7a:4a
+     config:     PORT_DOWN
+     state:      LINK_DOWN
+     speed: 0 Mbps now, 0 Mbps max
+OFPT_GET_CONFIG_REPLY (OF1.3) (xid=0x5): frags=normal miss_send_len=0
